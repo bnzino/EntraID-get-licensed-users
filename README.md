@@ -112,7 +112,7 @@ Following the steps above keeps the workspace tidy, documents the license in eve
 - **Permission errors**: re-run `Connect-MgGraph` with an account that has the listed scopes.
 
 ## License
-Copyright (c) 2025 Bensha1113.
+Copyright (c) 2025 bnzino.
 
 Released under the [MIT License](LICENSE):
 
